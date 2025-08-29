@@ -1,0 +1,7 @@
+Pandas Demo = Dataframe and Series & Indexes, Filtering
+Pandas Demo1 = Sorting
+Pandas Demo2 = Cleaning and replacing data
+Pandas Demo3 = Time Series Data
+snippets = Add/remove rows and columns
+snippets1 = Updating values
+snippets2 = Cleaning and replacing Data
